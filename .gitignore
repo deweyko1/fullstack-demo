@@ -1,0 +1,43 @@
+# Node
+node_modules/
+.npm/
+.nuxt/
+.vite/
+dist/
+*.log
+
+# Java
+**/target/
+*.class
+*.jar
+*.war
+
+# Maven
+**/mvnw*
+!**/mvnw/**
+**/.mvn/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.swp
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Environment
+.env
+.env.local
+*.env
+
+# Database
+spring-boot-backend/data/
+spring-boot-backend/*.db
+
+# Ollama installer
+OllamaSetup.exe
+
+# Git installer
+Git-Installer.exe
