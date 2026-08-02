@@ -36,6 +36,10 @@
           key="dashboard"
           @navigate="activeTab = $event"
         />
+        <SpikeDashboard
+          v-else-if="activeTab === 'spike'"
+          key="spike"
+        />
         <GreetingManager
           v-else-if="activeTab === 'greetings'"
           key="greetings"
@@ -99,6 +103,7 @@ const activeTab = ref('dashboard')
 
 const tabs = [
   { id: 'dashboard', label: 'Dashboard', icon: '📊' },
+  { id: 'spike', label: 'Spike', icon: '⚡' },
   { id: 'greetings', label: 'Greetings', icon: '💬' },
   { id: 'todos', label: 'Todos', icon: '✅' },
   { id: 'counter', label: 'Counter', icon: '🔢' },

@@ -11,11 +11,13 @@ import LayoutDemo from './components/LayoutDemo'
 import FancyDemos from './components/FancyDemos'
 import DataGridExamples from './components/DataGridExamples'
 import AIChat from './components/AIChat'
+import SpikeDashboard from './components/SpikeDashboard'
 
 export type ToastHandle = { add: (message: string, type: 'success' | 'error' | 'info') => void }
 
 const tabs = [
   { id: 'dashboard', label: 'Dashboard', icon: '📊' },
+  { id: 'spike', label: 'Spike', icon: '⚡' },
   { id: 'greetings', label: 'Greetings', icon: '💬' },
   { id: 'todos', label: 'Todos', icon: '✅' },
   { id: 'counter', label: 'Counter', icon: '🔢' },
@@ -76,6 +78,7 @@ export default function App() {
         {activeTab === 'profile' && <ProfileForm onLog={onLog} />}
         {activeTab === 'layout' && <LayoutDemo />}
         {activeTab === 'fancy' && <FancyDemos />}
+        {activeTab === 'spike' && <SpikeDashboard />}
         {activeTab === 'datagrid' && <DataGridExamples />}
         {activeTab === 'aichat' && <AIChat />}
       </main>
