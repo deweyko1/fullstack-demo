@@ -14,7 +14,11 @@ public class CorsConfig {
             @Override
             public void addCorsMappings(CorsRegistry registry) {
                 registry.addMapping("/api/**")
-                        .allowedOrigins("http://localhost:3000", "http://localhost:4000")
+                        .allowedOrigins(
+                                "http://localhost:3000",
+                                "http://localhost:4000",
+                                "http://localhost:5173"
+                        )
                         .allowedMethods("GET", "POST", "OPTIONS");
             }
         };
