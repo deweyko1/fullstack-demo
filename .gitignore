@@ -41,3 +41,6 @@ OllamaSetup.exe
 
 # Git installer
 Git-Installer.exe
+
+# Local GraphRAG model weights (multi-GB; do not commit)
+graphrag/models/
